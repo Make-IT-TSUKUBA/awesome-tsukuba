@@ -170,6 +170,7 @@
 
 - [えりたんBot (iOS, Android)](https://eritanbot.net/) - キャンパスマップや循環バスの時刻表や授業の教室検索が行えるアプリ。
 - [筑波大学 面積比較アプリ (Android)](https://play.google.com/store/apps/details?id=info.nakajimadevnakajima.tsukubaunivcompare) - 筑波大学の面積をGoogle Map上で体感できるアプリ。
+- [ReMynd](https://remyndai.com) - MacとAIエージェントにローカル写真記憶を提供するmacOSデスクトップアプリ。アクティブウィンドウを記録し、Mac上でローカル音声文字起こしを実行。デフォルトでお使いのコンピュータに保存されます。
 - <s>[つくばモデルアプリ(終了)](https://www.newforestar.com/tsukubamodelapp/)</s> - 大学循環バスの現在位置や時刻表がわかるアプリ。
 - <s>[iTsukuba(終了)](https://app-liv.jp/1399122/)</s> - 時間割の管理やバスの時刻表がわかるアプリ。
 - <s>[つくポン(終了)](https://iphone.308413110.com/ranking/detail/828517891/)</s> - 大学の時刻表や当日の天気、授業開始時刻のカウントダウンができるアプリ。
