@@ -25,7 +25,7 @@
 
 ### クラウドサービス
 
-- [sメール](https://cloudmail.u.tsukuba.ac.jp/) - 大学で利用できるメールアドレス。
+- [sメール](https://www.u.tsukuba.ac.jp/email/) - 大学で利用できるメールアドレス。
 - [ホーム使用量確認・増量](https://www.u.tsukuba.ac.jp/disk/) - ホームディレクトリの容量を増量申請できる。
 - [OneDrive for Business](https://onedrive.live.com/about/ja-jp/signin/) - 1TBまでOnedriveが利用できる。
 - [リモートアクセス](https://www.u.tsukuba.ac.jp/remote/) - 大学の共用パソコンにVNCやブラウザからリモートデスクトップが行える。
@@ -42,7 +42,7 @@
 - [Mathematica サイトライセンス](https://www.cc.tsukuba.ac.jp/wp/service/sl/mathematica/) - Mathematica for Studentsが無料で利用できる。
 - [Microsoft 製品 (EES 特典：個人使用)](https://www.cc.tsukuba.ac.jp/wp/service/sl/ees/tokuten/) - Microsoft Officeが無料でインストールできる。
 - [Microsoft Azure Dev Tools for Teaching](https://www.cc.tsukuba.ac.jp/wp/service/sl/ees/microsoft_azuredevtools/) - Windows 11やVisual Studio Enterpriseなどが無料で利用できる。
-- [MS Surface](https://www.cc.tsukuba.ac.jp/wp/service/surface/) - Surfaceを割引価格で購入できる。
+- <s>[MS Surface (終了)](https://web.archive.org/web/20230331125105/https://www.cc.tsukuba.ac.jp/wp/service/surface/)</s> - Surfaceを割引価格で購入できる。
 - [Apple On Campus (AOC)](https://www.cc.tsukuba.ac.jp/wp/service/apple-on-campus/) - Apple製品を割引価格で購入できる。
 
 ## 公式サービス関連
@@ -59,9 +59,9 @@
 #### Webサービス・Webサイト
 
 - [KdBもどき](https://make-it-tsukuba.github.io/alternative-tsukuba-kdb/) - KdBの代替サービス。フロントエンドのみで動作する。KdBより検索が高速。
-- [sylms Explorer](https://sylms-explorer.open.coins.tsukuba.ac.jp/) - KdBの代替サービス。独自のデータベースとAPIを持っている。KdBより検索が高速。
+- <s>[sylms Explorer (終了)](https://sylms-explorer.open.coins.tsukuba.ac.jp/)</s> - KdBの代替サービス。独自のデータベースとAPIを持っている。KdBより検索が高速。
 - <s>[KdBシラバスミラー](https://github.com/Make-IT-TSUKUBA/alternative-tsukuba-syllabus/)</s> - KdBが保存しているシラバスページをミラーするサイト。KdBもどきから表示できる。
-- [KdB2](https://kdb2.tsukuba.one/) - KdBの代替サービス。シラバスを参照、検索するためのREST APIを持つ。[オープンソース](https://github.com/until-tsukuba/kdb2-server)。
+- <s>[KdB2 (終了)](https://web.archive.org/web/20231004195830/https://kdb2.tsukuba.one/)</s> - KdBの代替サービス。シラバスを参照、検索するためのREST APIを持つ。[オープンソース](https://github.com/until-tsukuba/kdb2-server)。
 
 ### manaba
 
@@ -88,7 +88,7 @@
 - [M TimeTable](https://github.com/slimalized/M-TimeTable) - 筑波大学のmanabaの各コースへのリンクを時間割形式に配置するブラウザ拡張。[Chrome拡張](https://chrome.google.com/webstore/detail/m-timetable/jmfoeljnikfibijlkhmjgpjkdendagab)。
 - [Manaba24 for Tsukuba (Chrome)](https://chromewebstore.google.com/detail/lclihomnbcnjabamalgdeelhlkgjdcgf) - Manabaの締切時間表示を0:00ではなく前日の24:00に変更します。
 - [Manabaedge for Tsukuba (Chrome)](https://chromewebstore.google.com/detail/manabadge-for-tsukuba/llngngnaoofnfekodekfgobkabdlfmbp) - Manabaの未提出課題の数を表示します。
-- <s>[self-esteem (Chrome)](https://github.com/yudukikun5120/self-esteem)</s> - manabaの成績ページで相対位置をパーセントで表示する。manaba Enhancedに統合されたため開発は終了した。
+- <s>[self-esteem (Chrome)](https://web.archive.org/web/20220509165748/https://github.com/yudukikun5120/self-esteem)</s> - manabaの成績ページで相対位置をパーセントで表示する。manaba Enhancedに統合されたため開発は終了した。
 
 ### PaperCut MF
 
@@ -102,7 +102,7 @@
 
 #### CLI
 
-- [twins2mkdir](https://github.com/yudukikun5120/twins2mkdir) - TWINS の履修科目を表す CSV ファイルから，科目ごとにディレクトリを作成するシェルスクリプト。
+- <s>[twins2mkdir (終了)](https://web.archive.org/web/20221229111915/https://github.com/yudukikun5120/twins2mkdir)</s> - TWINS の履修科目を表す CSV ファイルから，科目ごとにディレクトリを作成するシェルスクリプト。
 - [gpa_klis.py](https://gist.github.com/eniehack/f3aff92cff4ee86a7c1ba337073b8869) -  TWINSで生成されたCSVからGPAを計算するツール。klis用。
 - <s>[twins (長期間未更新)](https://github.com/coins13/twins)</s> -  Command-line interface to TWINS。
 
@@ -115,7 +115,7 @@
 - [Put kdb link to twins subjects (Chrome)](https://chrome.google.com/webstore/detail/put-kdb-link-to-twins-sub/ddamljpbkecmjljapdkpepibancdiljd) - twinsの科目番号をシラバス（KdB）へのリンクにする。
 - [TWINS Enhanced (Userscript)](https://github.com/mkobayashime/twins-enhanced) - しばらく操作しないときにtwinsから自動ログインされるのを防ぐ。
 - [userscript-twins-insert-article-url-button (Userscript)](https://github.com/shuuji3/userscript-twins-insert-article-url-button) - 筑波大学のtwinsに「個別のお知らせページを開くボタン」と「他人と共有できるURLをコピーするボタン」を追加するスクリプト。
-- [Advanced-Twins (Userscript)](https://github.com/refiaa/Advanced-Twins) - Twinsの機能を拡張し、履修登録・削除、科目検索、シラバス確認などを改善するスクリプト。
+- [Advanced-Twins (Userscript)](https://github.com/chihiro-univ/Advanced-Twins) - Twinsの機能を拡張し、履修登録・削除、科目検索、シラバス確認などを改善するスクリプト。
 
 ### Tulips
 
@@ -139,7 +139,7 @@
 
 ### CLI
 
-- [twinc-cli](https://github.com/yudukikun5120/twinc-cli) - TwinCのcommand-lineバージョン。
+- <s>[twinc-cli (終了)](https://web.archive.org/web/20230112145433/https://github.com/yudukikun5120/twinc-cli)</s> - TwinCのcommand-lineバージョン。
 
 ### 卒業要件、移行要件確認
 
@@ -162,16 +162,16 @@
 
 #### Webサービス・Webサイト
 
-- [筑波大学 自販機 Map](https://itf-vendingmachine.vercel.app/) - 筑波大学構内の自動販売機の場所を一覧できるサイト。
-- <s>[BusVis(終了)](https://busvis.herokuapp.com/)</s> - 大学循環バスの現在位置や時刻表がわかるサイト。
-- [Campus GIS](https://land.geo.tsukuba.ac.jp/campusgis/CampusGIS_jpn_big.aspx) - 筑波大学構内の施設（レストランから非常電話まで）を航空写真や主題図上から確認できるサイト。
+- [筑波大学 自販機 Map](https://vendmap.tsukuba.dev/) - 筑波大学構内の自動販売機の場所を一覧できるサイト。
+- <s>[BusVis(終了)](https://web.archive.org/web/20220616063545/https://busvis.herokuapp.com/)</s> - 大学循環バスの現在位置や時刻表がわかるサイト。
+- <s>[Campus GIS (アクセス不能)](https://web.archive.org/web/20250916124227/https://land.geo.tsukuba.ac.jp/campusgis/CampusGIS_jpn_big.aspx)</s> - 筑波大学構内の施設（レストランから非常電話まで）を航空写真や主題図上から確認できるサイト。
 
 #### アプリ
 
 - [えりたんBot (iOS, Android)](https://eritanbot.net/) - キャンパスマップや循環バスの時刻表や授業の教室検索が行えるアプリ。
-- [筑波大学 面積比較アプリ (Android)](https://play.google.com/store/apps/details?id=info.nakajimadevnakajima.tsukubaunivcompare) - 筑波大学の面積をGoogle Map上で体感できるアプリ。
+- <s>[筑波大学 面積比較アプリ (Android, 終了)](https://web.archive.org/web/20220316115213/https://play.google.com/store/apps/details?id=info.nakajimadevnakajima.tsukubaunivcompare)</s> - 筑波大学の面積をGoogle Map上で体感できるアプリ。
 - <s>[つくばモデルアプリ(終了)](https://www.newforestar.com/tsukubamodelapp/)</s> - 大学循環バスの現在位置や時刻表がわかるアプリ。
-- <s>[iTsukuba(終了)](https://app-liv.jp/1399122/)</s> - 時間割の管理やバスの時刻表がわかるアプリ。
+- <s>[iTsukuba(終了)](https://web.archive.org/web/20240417065533/https://app-liv.jp/1399122/)</s> - 時間割の管理やバスの時刻表がわかるアプリ。
 - <s>[つくポン(終了)](https://iphone.308413110.com/ranking/detail/828517891/)</s> - 大学の時刻表や当日の天気、授業開始時刻のカウントダウンができるアプリ。
 
 ### 生活
@@ -187,7 +187,7 @@
 - [A+つくば](https://www.aplus-tsukuba.net/) - 講義に関するわからない点を匿名で質問でき、他の学生に回答してもらえるサービス。
 - [Klis Statistics](https://argonism.github.io/KlisStatistics/) - klisの成績分布・授業評価がグラフィカルに表示できるサイト。
 - <s>[Welcoins (長期間未更新)](https://github.com/coins13/welcoins)</s> - 新歓合宿および懇親会の出欠確認、出欠統計が行える簡易登録フォーム。
-- [self-esteem Grade Millefeuille](https://yudukikun5120.github.io/self-esteem-millefeuille/) - twins からエクスポートした CSV を読み込み、自分の成績分布を視覚化する。
+- <s>[self-esteem Grade Millefeuille (終了)](https://web.archive.org/web/20220902161724/https://yudukikun5120.github.io/self-esteem-millefeuille/)</s> - twins からエクスポートした CSV を読み込み、自分の成績分布を視覚化する。
 - [筑波大学新歓Web](https://www.stb.tsukuba.ac.jp/~shinkan-web/) -  筑波大学のサークル等の団体の情報をまとめたポータルサイト。 [ソース](https://github.com/tsukuba-shinkan)
 - <s>[桐の葉(終了)](https://github.com/himkt/kirinoha)</s> - 科目検索サービス。
 
@@ -318,14 +318,14 @@
 #### mastLT
 
 - [mastLT #2](https://togetter.com/li/296599)
-- [mastLT #5](https://ko31.github.io/atnd-archive/event/49644.html)
+- [mastLT #5](https://web.archive.org/web/20220521121833/https://ko31.github.io/atnd-archive/event/49644.html)
 - [mastLT #6](https://togetter.com/li/818833)
 - [mastLT #7](https://twipla.jp/events/211202)
 
 #### coinsLT
 
 - [ホームページ](https://coinslt.org/)
-- [coinsLT 0](https://atnd.org/events/51236)
+- [coinsLT 0](https://web.archive.org/web/20191212052908/https://atnd.org/events/51236)
 - [coinsLT 1](https://connpass.com/event/10073/)
 - [coinsLT 10](https://connpass.com/event/10782/)
 - [coinsLT 11](https://coinslt.connpass.com/event/17415/)
@@ -341,12 +341,12 @@
 
 #### ITF.競プロCTF勉強会
 
-- [第二回](https://atnd.org/events/73804)
+- [第二回](https://web.archive.org/web/20191216050015/https://atnd.org/events/73804)
 
 #### その他
 
 - [情つくば](https://twitter.com/inftsukuba) [Youtube](https://www.youtube.com/channel/UCgNjwsxZCf4EInQuu06ZuUA)
-- [春日LT](https://ko31.github.io/atnd-archive/event/87734.html) [Youtube](https://www.youtube.com/watch?v=oF6cuDEdlPY)
+- [春日LT](https://web.archive.org/web/20201104133833/https://ko31.github.io/atnd-archive/event/87734.html) [Youtube](https://www.youtube.com/watch?v=oF6cuDEdlPY)
 
 ## 情報収集
 
@@ -371,13 +371,13 @@
 
 #### イベント
 
-- [筑波大学 スポーツデー](https://www.spoday.info/feed/)
+- [筑波大学 スポーツデー](https://www.stb.tsukuba.ac.jp/~spoday/?feed=rss2)
 - [中央アジア・日本人材育成プロジェクト](https://centralasia.jinsha.tsukuba.ac.jp/feed)
 - [筑波大学スチューデントサポートセンター](https://ssc.sec.tsukuba.ac.jp/feed)
 
 #### その他
 
-- [筑波大学基金](https://futureship.sec.tsukuba.ac.jp/news/rss)
+- <s>[筑波大学基金 (終了)](https://web.archive.org/web/20240224064022/https://futureship.sec.tsukuba.ac.jp/news/rss)</s>
 - [筑波大学学生相談室](https://soudan.sec.tsukuba.ac.jp/feed)
 - [筑波大学　オープンファシリティー推進機構](https://openfacility.sec.tsukuba.ac.jp/public/feed/)
 - [筑波大学 春日地区クラス代表者会議](https://www.stb.tsukuba.ac.jp/~kasuga-campus/feed)
@@ -386,8 +386,8 @@
 
 大学内に存在するソフトウェア開発を行う団体や、プログラマーっぽい人が集まる団体、授業などについて。
 
-- [筑波大学を便利にする会](https://mit.tsukuba.me/)
-- [open-coins](https://www.open.coins.tsukuba.ac.jp/) - 学類の使わなくなった古い計算資源を用いてサービスを提供する団体。学類共同マシンの起動中OSをオンラインで確認できるサービスなどがある。
+- [筑波大学を便利にする会](https://github.com/Make-IT-TSUKUBA)
+- <s>[open-coins (終了)](https://web.archive.org/web/20220805130150/https://www.open.coins.tsukuba.ac.jp/)</s> - 学類の使わなくなった古い計算資源を用いてサービスを提供する団体。学類共同マシンの起動中OSをオンラインで確認できるサービスなどがある。
 - [全代会 総務委員会 情報部門](https://www.stb.tsukuba.ac.jp/~zdk/committee-general-affairs)
 - [全代会 情報処理推進特別委員会](https://www.stb.tsukuba.ac.jp/~zdk/ipc)
   - UNTIL
@@ -397,7 +397,7 @@
 - [OpenEsys](https://ayu.open.esys.tsukuba.ac.jp/)
 - [AC部屋](http://www.ac-room.org/)
 - Tsukuba System Programming Enthusiasts - システムプログラミングに関するコミュニティ。筑波大学のDiscord Student Hubから参加できる。
-- <s>[COINS Project(終了)](https://web.archive.org/web/http://coins-p.cs.tsukuba.ac.jp/)</s> - coins学生によるサービス開発グループのサイト。
+- <s>[COINS Project(終了)](https://web.archive.org/web/20170910061122/http://coins-p.cs.tsukuba.ac.jp/)</s> - coins学生によるサービス開発グループのサイト。
 
 ## 講義
 

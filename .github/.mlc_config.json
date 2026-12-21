@@ -1,0 +1,24 @@
+{
+  "aliveStatusCodes": [
+    200,
+    206
+  ],
+  "ignorePatterns": [
+    {
+      "pattern": "^https://web\\.archive\\.org/web/"
+    },
+    {
+      "pattern": "^https://sylms-explorer\\.open\\.coins\\.tsukuba\\.ac\\.jp/"
+    },
+    {
+      "pattern": "^https://misskey\\.until\\.tsukuba\\.one"
+    },
+    {
+      "pattern": "^https://tsukubaskey\\.com"
+    },
+    {
+      "pattern": "^https://www\\.npmjs\\.com/package/"
+    }
+  ],
+  "timeout": "10s"
+}
