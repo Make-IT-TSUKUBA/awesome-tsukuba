@@ -130,6 +130,7 @@
 #### アプリ
 
 - [Twin:te (iOS, Android)](https://www.twinte.net/) - 筑波大生専用時間割アプリ。PCからログインも行える。
+- [つくぷら (iOS, Android)](https://newnet.jp/tsukuba-plus/) - 時間割、manabaの課題の締切、循環バスの次の便を確認できる筑波大生向けのアプリ。日本語、英語、中国語、韓国語に対応。
 
 #### Webサービス・Webサイト
 
